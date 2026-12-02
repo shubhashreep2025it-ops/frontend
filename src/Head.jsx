@@ -6,7 +6,7 @@ function Head() {
   return (
     <>
     <header style={{display:"flex",justifyContent:"space-around"}}>
-      <img height={40} width={40}src="https://zerodha.com/static/images/logo.svg" alt=""/>
+      <img height={40} width={40}src="******" alt=""/>
       <nav style={{display:"flex",gap:"30px",alignItems:"center"}}>
       <Link to={'/register'}><a href="">Signup</a></Link>
       <Link to={'/about'}><a href="">About</a></Link>
