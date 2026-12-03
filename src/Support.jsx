@@ -1,5 +1,5 @@
 import { useState } from "react"
-
+//Login page
 function Support() {
   const[email,setemail]=useState("")
   const[password,setpassword]=useState("")
