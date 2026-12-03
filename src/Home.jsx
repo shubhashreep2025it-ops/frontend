@@ -2,7 +2,7 @@ function Home() {
   return (
     <>
      <div style={{textAlign:"center"}}>
-    <img src="****=""/>
+    <img src="https://zerodha.com/static/images/landing.svg"/>
     <h1>Invest in verything</h1>
     <p>Online platform to invest in stocks, IPOs, derivatives, mutual funds, ETFs, bonds, and more.</p>
     <button>Sign up</button>
